@@ -1,14 +1,10 @@
 
-===================
-    My_animeapp
-===================
+===================My_animeapp===================
 
  1- "_" in the name is not an error
 
 
-========================
-    what the app do ?
-========================
+========================what the app do ?========================
 
 1- It is not an app to watch anime.
 
@@ -17,9 +13,7 @@
 3- Also find new anime to watch
 
 
-===================
-    more info ?    
-===================
+===================more info ?===================
 
 1-You can sort in 3 basic category: -"I want to watch" 
                                         -"I already watched, and i rated it ??? out of 100"
@@ -38,9 +32,8 @@
 
 
 5- i don't know
-=====================
-    when?
-=====================
+
+=====================when?=====================
 
 i don;t know maybe maybe. 
 
