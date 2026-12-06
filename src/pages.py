@@ -1,18 +1,5 @@
 from generalfunc import *
 
-def getsize(container, dimension):
-    container.update()
-
-    width = container.winfo_width()
-    height = container.winfo_height()
-
-    if (dimension == "height"):
-        return height
-    if (dimension  == "width"):
-        return width
-    
-    return -1
-
 def setting(root, container):
     clear(container)
 
@@ -48,7 +35,7 @@ def search_pages(root, container):
     ttk.Entry(container, textvariable=anime_name_var).place(x=10, y=60)
 
     result_frame = ttk.Frame(container)
-    result_frame.place(x=10, y=100, width=600, height=400)
+    result_frame.place(x=10, y=100, relwidth=1, relheight=1)
     Cbutton(container, "SEARCH", lambda: submit(anime_name_var.get(), result_frame), 200, 56)
 
 def main_page(root, container):

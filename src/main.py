@@ -19,6 +19,7 @@ def main():
     container.place(x=0, y=0, relwidth=1, relheight=1)
 
     main_page(root, container)
+    root.update()
     root.mainloop()
 
 if __name__ == "__main__":

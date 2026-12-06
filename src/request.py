@@ -6,14 +6,14 @@ QUERY = '''
 query ($search: String) {
   Media(search: $search, type: ANIME) {
     id
-    title {
-      romaji
-      english
-      native
-    }
-    coverImage {
-      large
-    }
+    title { romaji english native }
+    coverImage { large }
+    averageScore
+    genres
+    tags {name rank}
+    episodes
+    status
+    description
   }
 }
 '''
