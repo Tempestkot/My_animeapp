@@ -1,6 +1,5 @@
 from tkinter import *
 from tkinter import ttk
-
 from pages import *
 from request import *
 from generalfunc import *

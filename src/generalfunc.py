@@ -3,11 +3,9 @@ from tkinter import ttk
 from request import *
 
 def clear(parent):
-    for widget in parent.winfo_children():
-        widget.destroy()
+    for widget in parent.winfo_children():widget.destroy();
 
-def Cbutton(parent, text, command, x, y):
-    ttk.Button(parent, text=text, command=command, style="Red.TButton").place(x=x, y=y)
+def Cbutton(parent, text, command, x, y):ttk.Button(parent, text=text, command=command, style="Red.TButton").place(x=x, y=y)
 
 def getsize(container, dimension):
     container.update()
@@ -15,11 +13,8 @@ def getsize(container, dimension):
     width = container.winfo_width()
     height = container.winfo_height()
 
-    if (dimension == "height"):
-        return height
-    if (dimension  == "width"):
-        return width
-    
+    if (dimension == "height"):return height
+    if (dimension  == "width"):return width
     return -1
 
 def show_description(parent, text):
@@ -27,8 +22,7 @@ def show_description(parent, text):
     label = ttk.Label(parent, text=text, wraplength=300, justify="left")
     label.place(x=320, y=150)
 
-    def on_resize(event):
-        label.config(wraplength=event.width / 1.5)
+    def on_resize(event):label.config(wraplength=event.width / 1.5)
 
     parent.bind("<Configure>", on_resize)
 
