@@ -71,3 +71,7 @@ def submit(name, result_frame):
     ttk.Label(result_frame, text=status).place(x=280, y=130)
 
     show_description(result_frame, description)
+
+
+def load_popular():
+    search_anime

@@ -50,4 +50,10 @@ def main_page(root, container):
     Cbutton(container, "SETTING", lambda: setting(root, container), 210, 10)
     Cbutton(container, "QUIT", root.destroy,310, 10)
 
+    result_frame = ttk.Frame(container)
+    result_frame.place(x=10, y=100, relwidth=1, relheight=1)
+    Cbutton(container, "SEARCH", lambda: pop_anime(), 200, 56)
+
+
     ttk.Label(container, text="The home page is steal dont cofigurate so yeah").place(x=600, y=40)
+    pop_anime()
